@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Roberto Negro — Cybersecurity Engineer</title>
+<title>Roberto Negro — Systems &amp; Cyber Security Engineer, IT &amp; General</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -48,7 +48,6 @@
     pointer-events:none;
     mask-image: radial-gradient(circle at 50% 40%, black 0%, transparent 70%);
   }
-
   .lang-form{
     position:fixed; top:16px; right:16px;
     font-family:var(--mono); font-size:12px; color:var(--text-dim);
@@ -58,7 +57,6 @@
     background:var(--surface); color:var(--text); border:1px solid var(--border);
     border-radius:4px; padding:4px 6px; font-family:var(--mono); font-size:12px;
   }
-
   .term{
     width:100%; max-width:560px;
     background:var(--surface);
@@ -78,7 +76,6 @@
   .dot.yellow{background:var(--yellow);}
   .dot.green{background:var(--accent); box-shadow:0 0 8px rgba(63,198,179,0.6); animation:pulse 2.6s ease-in-out infinite;}
   @keyframes pulse{0%,100%{opacity:1;} 50%{opacity:0.45;}}
-
   .addcontact-row{display:flex; gap:10px; flex-wrap:wrap; margin:4px 0 14px;}
   .addcontact-cta{
     display:inline-flex; align-items:center; justify-content:center; gap:9px;
@@ -98,7 +95,6 @@
     cursor:pointer;
   }
   .addreminder-cta:hover{border-color:var(--accent); color:var(--accent);}
-
   .followup-toast{
     display:none; align-items:center; justify-content:space-between; gap:12px;
     margin-top:10px; padding:12px 14px;
@@ -109,34 +105,22 @@
   @keyframes toastIn{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);}}
   .followup-toast .toast-text{flex:1;}
   .followup-toast .toast-actions{display:flex; gap:8px; align-items:center; flex-shrink:0;}
-  .followup-toast .toast-btn{
-    font-family:var(--mono); font-size:11.5px; background:var(--accent); color:#06110f;
-    font-weight:600; border:none; border-radius:5px; padding:7px 11px; cursor:pointer; white-space:nowrap;
-  }
-  .followup-toast .toast-btn:hover{background:#57d4c2;}
   .followup-toast .toast-close{
     background:none; border:none; color:var(--text-dim); cursor:pointer; font-size:15px; line-height:1; padding:2px 4px;
   }
   .followup-toast .toast-close:hover{color:var(--text);}
-  .term-title{
-    margin-left:6px; font-family:var(--mono); font-size:12px; color:var(--text-dim);
-  }
-  .term-tabs{
-    margin-left:auto; display:flex; gap:2px;
-  }
+  .term-title{margin-left:6px; font-family:var(--mono); font-size:12px; color:var(--text-dim);}
+  .term-tabs{margin-left:auto; display:flex; gap:2px;}
   .term-tabs button{
     font-family:var(--mono); font-size:11px; color:var(--text-dim);
     background:none; border:none; cursor:pointer;
     padding:5px 10px; border-radius:5px; letter-spacing:0.02em;
   }
   .term-tabs button:hover{color:var(--text);}
-
   .term-body{padding:26px 26px 28px;}
-
   .line{font-family:var(--mono); font-size:13px; color:var(--text-dim); line-height:1.7;}
   .line .prompt{color:var(--accent);}
   .line .cmd{color:var(--text);}
-
   #typed-name{
     font-family:var(--mono); font-weight:700; font-size:26px; color:var(--text);
     letter-spacing:-0.01em; margin:6px 0 2px;
@@ -146,10 +130,8 @@
     margin-left:4px; vertical-align:-3px; animation:blink 1s step-end infinite;
   }
   @keyframes blink{0%,50%{opacity:1;} 50.01%,100%{opacity:0;}}
-
   .role{font-family:var(--mono); font-size:13px; color:var(--accent); margin-bottom:18px;}
   .role .amp{color:var(--warm);}
-
   .avatar-row{display:flex; gap:16px; align-items:center; margin:6px 0 20px;}
   .avatar{
     width:74px; height:74px; border-radius:8px; object-fit:cover;
@@ -159,13 +141,11 @@
   .status-block{font-family:var(--mono); font-size:12px; color:var(--text-dim); line-height:1.6;}
   .status-block b{color:var(--text);}
   .status-block .ok{color:var(--accent);}
-
   .contact-list{list-style:none; font-family:var(--mono); font-size:13px; margin-top:10px;}
   .contact-list li{margin-bottom:9px; display:flex; align-items:center; gap:10px;}
   .contact-list a{color:var(--text); text-decoration:none; border-bottom:1px solid transparent;}
   .contact-list a:hover{color:var(--accent); border-bottom-color:var(--accent);}
   .contact-list svg{flex-shrink:0; opacity:0.85;}
-
   .tags{display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 22px;}
   .tag{
     font-family:var(--mono); font-size:11px; letter-spacing:0.03em;
@@ -173,7 +153,6 @@
     border:1px solid rgba(63,198,179,0.22);
     padding:5px 10px; border-radius:5px;
   }
-
   .cta-row{display:flex; gap:10px; margin-bottom:16px; flex-wrap:wrap;}
   .btn{
     font-family:var(--mono); font-size:12.5px; letter-spacing:0.02em;
@@ -184,9 +163,6 @@
   }
   .btn-primary{background:var(--accent); color:#06110f; font-weight:700; border-color:var(--accent); font-size:14.5px; padding:13px 22px;}
   .btn-primary:hover{background:#57d4c2;}
-  .btn-ghost:hover{color:var(--text); border-color:var(--text-dim);}
-
-  /* tutoring CTA — distinct treatment */
   .tutor-cta{
     margin-top:4px; margin-bottom:22px;
     border:1px dashed rgba(230,180,92,0.4);
@@ -198,12 +174,8 @@
   }
   .tutor-cta .msg{font-family:var(--sans); font-size:13.5px; color:var(--text);}
   .tutor-cta .msg b{color:var(--warm);}
-  .tutor-cta a.btn{
-    background:var(--warm); color:#1a1204; border-color:var(--warm); font-weight:600; white-space:nowrap;
-  }
+  .tutor-cta a.btn{background:var(--warm); color:#1a1204; border-color:var(--warm); font-weight:600; white-space:nowrap;}
   .tutor-cta a.btn:hover{background:#edc274;}
-
-  /* modal */
   .modal-backdrop{
     position:fixed; inset:0; background:rgba(4,6,9,0.72);
     backdrop-filter:blur(3px);
@@ -228,23 +200,20 @@
   }
   .modal-close:hover{color:var(--text); border-color:var(--text-dim);}
   .modal-body{padding:24px 26px 28px;}
-
   .cmdline{font-family:var(--mono); font-size:13px; color:var(--text-dim); margin-bottom:18px;}
   .cmdline .prompt{color:var(--accent);}
   .cmdline .cmd{color:var(--text);}
-
   .sec{margin-bottom:24px;}
   .sec-title{font-family:var(--mono); font-weight:700; font-size:12px; letter-spacing:0.08em; color:var(--accent); margin-bottom:9px;}
   .sec p{font-family:var(--sans); font-size:14.5px; line-height:1.75; color:var(--text);}
   .hl{color:var(--warm); font-weight:600;}
-
   .category{margin-top:18px;}
   .cat-label{font-family:var(--mono); font-size:11.5px; font-weight:700; letter-spacing:0.08em; color:var(--warm); margin-bottom:8px;}
   .row{display:flex; align-items:baseline; gap:10px; font-family:var(--mono); font-size:13px; padding:5px 0; border-radius:4px;}
   .row:hover{background:rgba(63,198,179,0.05);}
   .row::before{content:"›"; color:var(--accent-dim);}
   .name{color:var(--text); flex:1;}
-
+  button:focus-visible, a:focus-visible, select:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
   @media (prefers-reduced-motion: reduce){
     .dot.green{animation:none;}
     #typed-name .cursor{animation:none;}
@@ -255,6 +224,7 @@
     .modal-body{padding:20px 18px 24px;}
     .tutor-cta{flex-direction:column; align-items:flex-start;}
   }
+
 </style>
 </head>
 <body>
@@ -283,32 +253,32 @@
     <div class="line"><span class="prompt">$</span> <span class="cmd">whoami</span></div>
     <div id="typed-name"></div>
 
-    <div class="role">Cybersecurity Engineer <span class="amp">@</span> ITG · Ethical Hacker</div>
+    <div class="role">Systems &amp; Cyber Security Engineer <span class="amp">@</span> IT &amp; General</div>
 
     <div class="avatar-row">
       <img class="avatar" src="Roberto_Negro.jpg" alt="Roberto Negro">
       <div class="status-block">
-        <div>host: <b>London, UK</b></div>
+        <div>host: <b>Edinburgh, UK</b></div>
         <div>status: <span class="ok">● active — monitoring client infrastructure</span></div>
       </div>
     </div>
 
     <div class="tags">
       <span class="tag">PENETRATION TESTING</span>
-      <span class="tag">THREAT MONITORING</span>
-      <span class="tag">DIGITAL FORENSICS</span>
+      <span class="tag">CYBER ESSENTIALS &amp; DCC</span>
       <span class="tag">NETWORK SECURITY</span>
+      <span class="tag">PFSENSE / NETGATE</span>
       <span class="tag">MICROSOFT 365 &amp; AZURE</span>
       <span class="tag">IT CONSULTANCY</span>
     </div>
 
     <ul class="contact-list">
       <li>
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.868-2.03-.967-.273-.099-.472-.148-.67.15-.198.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.917.53 3.71 1.451 5.24L2 22l4.878-1.428A9.955 9.955 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.94 7.94 0 0 1-4.294-1.25l-.308-.19-3.06.895.913-2.993-.2-.313A7.94 7.94 0 0 1 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.868-2.03-.967-.273-.099-.472-.148-.67.15-.198.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.917.53 3.71 1.451 5.24L2 22l4.878-1.428A9.955 9.955 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.94 7.94 0 0 1-4.294-1.25l-.308-.19-3.06.895.913-2.993-.2-.313A7.940 7.940 0 0 1 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg>
         <a href="https://wa.me/447920224546" target="_blank" rel="noopener">+44 7920 224546</a>
       </li>
       <li>
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.090 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         <a href="tel:+443303501525">0330 350 1525</a>
       </li>
       <li>
@@ -317,11 +287,11 @@
       </li>
       <li>
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        <a href="https://itandgeneral.com" target="_blank">itandgeneral.com</a>
+        <a href="https://itandgeneral.com" target="_blank" rel="noopener">itandgeneral.com</a>
       </li>
       <li>
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.44-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.27 2.36 4.27 5.44v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
-        <a href="https://www.linkedin.com/in/roberto-negro-36b545162" target="_blank">linkedin.com/in/roberto-negro</a>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.030-1.85-3.03-1.85 0-2.14 1.44-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.27 2.36 4.27 5.44v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+        <a href="https://www.linkedin.com/in/roberto-negro-36b545162" target="_blank" rel="noopener">linkedin.com/in/roberto-negro</a>
       </li>
     </ul>
 
@@ -340,7 +310,7 @@
       </button>
     </div>
 
-    <div class="followup-toast" id="followup-toast">
+    <div class="followup-toast" id="followup-toast" role="status">
       <div class="toast-text" id="followup-toast-msg">Contact saved.</div>
       <div class="toast-actions">
         <button class="toast-close" type="button" onclick="closeFollowupToast()" aria-label="Dismiss">✕</button>
@@ -349,14 +319,14 @@
 
     <div class="tutor-cta">
       <div class="msg" id="tutor-msg">Seeking to learn? <b>I can teach you.</b></div>
-      <a class="btn" href="https://www.superprof.co.uk/cyber-security-engineer-offering-security-computer-networks-memory-forensics-computer-science-tutoring.html" target="_blank" id="tutor-btn">View tutoring →</a>
+      <a class="btn" href="https://www.superprof.co.uk/cyber-security-engineer-offering-security-computer-networks-memory-forensics-computer-science-tutoring.html" target="_blank" rel="noopener" id="tutor-btn">View tutoring →</a>
     </div>
   </div>
 </div>
 
 <!-- ABOUT MODAL -->
 <div class="modal-backdrop" id="modal-about" onclick="if(event.target===this) closeModal('about')">
-  <div class="modal">
+  <div class="modal" role="dialog" aria-label="About">
     <div class="modal-bar">
       <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
       <div class="term-title">roberto@secops:~/about</div>
@@ -367,38 +337,38 @@
 
       <div class="sec">
         <div class="sec-title">BACKGROUND</div>
-        <p data-en="I'm a Systems &amp; Cyber Security Engineer in an IT consultancy/MSP, working across <span class='hl'>security</span>, <span class='hl'>networks</span>, and <span class='hl'>cloud operations</span> for small and mid-sized businesses. First-class honours BSc in Cyber Security and Digital Forensics."
-           data-it="Sono un Systems &amp; Cyber Security Engineer in una IT consultancy/MSP, mi occupo di <span class='hl'>sicurezza</span>, <span class='hl'>reti</span> e <span class='hl'>cloud operations</span> per piccole e medie imprese. Laureato con lode (BSc, Cyber Security and Digital Forensics)."></p>
+        <p data-en="I'm a Systems &amp; Cyber Security Engineer at IT &amp; General, a UK IT consultancy and MSP. I work across <span class='hl'>security</span>, <span class='hl'>networks</span> and <span class='hl'>cloud</span> for SMEs, schools, financial firms, public bodies and defence supply chain organisations. First-class honours BSc in Cyber Security and Digital Forensics."
+           data-it="Sono Systems &amp; Cyber Security Engineer in IT &amp; General, IT consultancy e MSP con sede nel Regno Unito. Mi occupo di <span class='hl'>sicurezza</span>, <span class='hl'>reti</span> e <span class='hl'>cloud</span> per PMI, scuole, società finanziarie, enti pubblici e aziende della filiera della difesa. Laureato con lode (BSc, Cyber Security and Digital Forensics)."></p>
       </div>
       <div class="sec">
         <div class="sec-title">DELIVERY APPROACH</div>
-        <p data-en="I deliver projects <span class='hl'>end to end</span>: scoping and estimates, PoC/lab testing, implementation and migrations, troubleshooting, customer updates, and clear handover documentation."
+        <p data-en="I deliver projects <span class='hl'>end to end</span>: scoping and estimates, PoC/lab testing, implementation and migrations, troubleshooting, customer updates and clear handover documentation."
            data-it="Seguo i progetti <span class='hl'>end-to-end</span>: scoping e preventivi, test PoC/lab, implementazione e migrazioni, troubleshooting, aggiornamenti al cliente e documentazione di handover chiara."></p>
       </div>
       <div class="sec">
         <div class="sec-title">DAY-TO-DAY</div>
-        <p data-en="Day-to-day I deliver security and infrastructure work across <span class='hl'>network/perimeter security</span>, <span class='hl'>hosted communications</span>, <span class='hl'>monitoring</span>, <span class='hl'>edge connectivity</span>, and <span class='hl'>Microsoft administration</span>, both on-premises and cloud-based."
-           data-it="Nel quotidiano mi occupo di sicurezza e infrastruttura: <span class='hl'>sicurezza di rete/perimetrale</span>, <span class='hl'>comunicazioni hosted</span>, <span class='hl'>monitoraggio</span>, <span class='hl'>connettività edge</span> e <span class='hl'>amministrazione Microsoft</span>, sia on-premises che in cloud."></p>
+        <p data-en="<span class='hl'>Network and perimeter security</span> (100+ pfSense firewalls deployed or migrated), <span class='hl'>Microsoft 365 and Azure</span>, <span class='hl'>hosted telephony</span>, and the day-to-day running of our <span class='hl'>private cloud</span>: email, DNS, CRM, logging and monitoring."
+           data-it="<span class='hl'>Sicurezza di rete e perimetrale</span> (oltre 100 firewall pfSense installati o migrati), <span class='hl'>Microsoft 365 e Azure</span>, <span class='hl'>telefonia hosted</span> e la gestione quotidiana del nostro <span class='hl'>cloud privato</span>: email, DNS, CRM, logging e monitoraggio."></p>
       </div>
       <div class="sec">
         <div class="sec-title">SECURITY PRACTICE</div>
-        <p data-en="I enjoy practical security work: <span class='hl'>audits</span>, <span class='hl'>hardening</span>, and actionable recommendations, and I keep sharpening my skills through <span class='hl'>CTFs</span> and hands-on <span class='hl'>penetration-testing</span> labs."
-           data-it="Mi piace il lavoro pratico di sicurezza: <span class='hl'>audit</span>, <span class='hl'>hardening</span> e raccomandazioni concrete, e continuo ad affinare le competenze con <span class='hl'>CTF</span> e lab di <span class='hl'>penetration testing</span> pratici."></p>
+        <p data-en="Authorised <span class='hl'>penetration tests</span> and security reviews of client websites, <span class='hl'>attack simulations</span> that show the gap between antivirus and EDR, plus audits, hardening and practical remediation."
+           data-it="<span class='hl'>Penetration test</span> autorizzati e security review dei siti dei clienti, <span class='hl'>simulazioni di attacco</span> che mostrano la differenza tra antivirus ed EDR, oltre ad audit, hardening e remediation concreta."></p>
       </div>
       <div class="sec">
-        <div class="sec-title">COMPLIANCE &amp; FORENSICS</div>
-        <p data-en="I'm also engaged in <span class='hl'>eDiscovery</span>, <span class='hl'>digital forensics SOPs</span>, and <span class='hl'>compliance frameworks</span> that help organisations improve security in a structured way."
-           data-it="Mi occupo inoltre di <span class='hl'>eDiscovery</span>, procedure di <span class='hl'>digital forensics</span> e <span class='hl'>framework di compliance</span>, per aiutare le organizzazioni a migliorare la sicurezza in modo strutturato."></p>
+        <div class="sec-title">COMPLIANCE</div>
+        <p data-en="I guide organisations through <span class='hl'>Cyber Essentials</span> and <span class='hl'>Defence Cyber Certification (DCC)</span> with an IASME-licensed Certification Body: gap analysis, security policies and technical remediation."
+           data-it="Accompagno le organizzazioni verso <span class='hl'>Cyber Essentials</span> e <span class='hl'>Defence Cyber Certification (DCC)</span> insieme a un Certification Body con licenza IASME: gap analysis, policy di sicurezza e remediation tecnica."></p>
       </div>
       <div class="sec">
         <div class="sec-title">TEACHING</div>
-        <p data-en="Hands-on tutoring in <span class='hl'>IT security</span>, <span class='hl'>memory forensics</span> (Volatility, Autopsy), and computer networks, with lessons built for practical, immediately applicable skills."
-           data-it="Lezioni pratiche in <span class='hl'>IT security</span>, <span class='hl'>memory forensics</span> (Volatility, Autopsy) e reti informatiche, progettate per competenze reali e applicabili da subito."></p>
+        <p data-en="Hands-on tutoring in <span class='hl'>cyber security</span>, <span class='hl'>digital forensics</span> (Volatility, Autopsy), computer networks and scripting, with lessons built for practical, immediately applicable skills."
+           data-it="Lezioni pratiche di <span class='hl'>cyber security</span>, <span class='hl'>digital forensics</span> (Volatility, Autopsy), reti informatiche e scripting, pensate per competenze reali e applicabili da subito."></p>
       </div>
       <div class="sec">
         <div class="sec-title">APPROACH</div>
-        <p data-en="Proactive problem-solving, applying <span class='hl'>lateral thinking</span> to design effective solutions for complex problems."
-           data-it="Problem-solving proattivo, con <span class='hl'>pensiero laterale</span> applicato a soluzioni efficaci per problemi complessi."></p>
+        <p data-en="Proactive problem-solving, and turning technical detail into <span class='hl'>clear business decisions</span>."
+           data-it="Problem-solving proattivo, trasformando i dettagli tecnici in <span class='hl'>decisioni di business chiare</span>."></p>
       </div>
     </div>
   </div>
@@ -406,7 +376,7 @@
 
 <!-- SKILLS MODAL -->
 <div class="modal-backdrop" id="modal-skills" onclick="if(event.target===this) closeModal('skills')">
-  <div class="modal">
+  <div class="modal" role="dialog" aria-label="Skills">
     <div class="modal-bar">
       <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
       <div class="term-title">roberto@secops:~/skills</div>
@@ -420,42 +390,34 @@
         <div class="row"><span class="name" data-en="pfSense / Netgate Deployments" data-it="Deployment pfSense / Netgate"></span></div>
         <div class="row"><span class="name">Microsoft 365 &amp; Azure Administration</span></div>
         <div class="row"><span class="name" data-en="Teltonika Solutions &amp; PoC Testing" data-it="Soluzioni Teltonika &amp; PoC Testing"></span></div>
-        <div class="row"><span class="name" data-en="Security Audits &amp; Hardening" data-it="Audit di Sicurezza &amp; Hardening"></span></div>
-        <div class="row"><span class="name" data-en="Hosted VoIP Systems" data-it="Sistemi VoIP Hosted"></span></div>
-        <div class="row"><span class="name" data-en="Monitoring &amp; Alerting Dashboards" data-it="Dashboard di Monitoraggio &amp; Alerting"></span></div>
-        <div class="row"><span class="name" data-en="E-commerce &amp; Web Integrations" data-it="E-commerce &amp; Integrazioni Web"></span></div>
+        <div class="row"><span class="name" data-en="Hosted VoIP (FreePBX)" data-it="VoIP Hosted (FreePBX)"></span></div>
+        <div class="row"><span class="name" data-en="Monitoring &amp; Logging (Zabbix, Graylog)" data-it="Monitoraggio &amp; Logging (Zabbix, Graylog)"></span></div>
         <div class="row"><span class="name" data-en="Business Development Support" data-it="Supporto Business Development"></span></div>
       </div>
 
       <div class="category">
-        <div class="cat-label" data-en="OFFENSIVE / DEFENSIVE SECURITY" data-it="SICUREZZA OFFENSIVA / DEFENSIVA"></div>
+        <div class="cat-label" data-en="SECURITY &amp; COMPLIANCE" data-it="SICUREZZA &amp; COMPLIANCE"></div>
         <div class="row"><span class="name">Penetration Testing</span></div>
-        <div class="row"><span class="name">Threat Monitoring</span></div>
-        <div class="row"><span class="name">VPN Configuration</span></div>
-        <div class="row"><span class="name">Cyber Compliance</span></div>
+        <div class="row"><span class="name" data-en="Attack Simulation" data-it="Simulazione di Attacchi"></span></div>
+        <div class="row"><span class="name" data-en="Security Audits &amp; Hardening" data-it="Audit di Sicurezza &amp; Hardening"></span></div>
+        <div class="row"><span class="name">Cyber Essentials &amp; DCC</span></div>
+        <div class="row"><span class="name" data-en="VPN Configuration" data-it="Configurazione VPN"></span></div>
       </div>
 
       <div class="category">
-        <div class="cat-label" data-en="DIGITAL FORENSICS" data-it="FORENSICA DIGITALE"></div>
-        <div class="row"><span class="name">Memory Analysis</span></div>
-        <div class="row"><span class="name">Volatility &amp; Autopsy</span></div>
-        <div class="row"><span class="name">eDiscovery</span></div>
-      </div>
-
-      <div class="category">
-        <div class="cat-label" data-en="NETWORKING & INFRASTRUCTURE" data-it="RETI E INFRASTRUTTURA"></div>
-        <div class="row"><span class="name">Network Configuration</span></div>
-        <div class="row"><span class="name">Network Protocol Analysis</span></div>
+        <div class="cat-label" data-en="NETWORKING &amp; INFRASTRUCTURE" data-it="RETI E INFRASTRUTTURA"></div>
+        <div class="row"><span class="name" data-en="Firewall &amp; Network Configuration" data-it="Configurazione Firewall &amp; Rete"></span></div>
+        <div class="row"><span class="name" data-en="Multi-vendor Firewall Migrations" data-it="Migrazioni Firewall Multi-vendor"></span></div>
+        <div class="row"><span class="name" data-en="Private Cloud Operations" data-it="Gestione Cloud Privato"></span></div>
         <div class="row"><span class="name">Linux</span></div>
         <div class="row"><span class="name">Windows</span></div>
       </div>
 
       <div class="category">
-        <div class="cat-label" data-en="DEVELOPMENT & OTHER" data-it="SVILUPPO E ALTRO"></div>
-        <div class="row"><span class="name">Web Development</span></div>
-        <div class="row"><span class="name">Programming</span></div>
-        <div class="row"><span class="name">Blockchain &amp; Smart Contracts</span></div>
-        <div class="row"><span class="name">Microsoft Office</span></div>
+        <div class="cat-label" data-en="AUTOMATION" data-it="AUTOMAZIONE"></div>
+        <div class="row"><span class="name" data-en="Python Automation" data-it="Automazione Python"></span></div>
+        <div class="row"><span class="name">PowerShell</span></div>
+        <div class="row"><span class="name" data-en="CRM Integrations" data-it="Integrazioni CRM"></span></div>
       </div>
     </div>
   </div>
@@ -465,8 +427,6 @@
 const LANG_STRINGS = {
   en: {
     cta: '→ Get in touch',
-    about: './about',
-    skills: './skills',
     vcard: 'Add to Contacts',
     reminder: 'Schedule a Catch-up',
     tutorMsg: 'Seeking to learn? <b>I can teach you.</b>',
@@ -476,8 +436,6 @@ const LANG_STRINGS = {
   },
   it: {
     cta: '→ Contattami',
-    about: './about',
-    skills: './skills',
     vcard: 'Aggiungi ai Contatti',
     reminder: 'Pianifica un Follow-up',
     tutorMsg: 'Vuoi imparare? <b>Posso insegnarti.</b>',
@@ -486,6 +444,25 @@ const LANG_STRINGS = {
     toastMsgReminder: 'Promemoria di follow-up aggiunto per la prossima settimana.'
   }
 };
+
+const VCARD_LINES = [
+    "BEGIN:VCARD",
+    "VERSION:3.0",
+    "N:Negro;Roberto;;;",
+    "FN:Roberto Negro",
+    "ORG:IT & General",
+    "TITLE:Systems & Cyber Security Engineer",
+    "TEL;TYPE=CELL:+447920224546",
+    "TEL;TYPE=WORK,VOICE:+443303501525",
+    "NOTE:Mobile number is WhatsApp only. Call the landline for voice calls.",
+    "EMAIL:roberto@itandgeneral.com",
+    "URL:https://www.linkedin.com/in/roberto-negro-36b545162",
+    "URL;TYPE=WORK:https://itandgeneral.com",
+    "ADR;TYPE=WORK:;;Edinburgh;;;;United Kingdom",
+    "END:VCARD"
+];
+const ICS_SUMMARY = "Catch up with Roberto from IT & General";
+const ICS_DESCRIPTION = "Quick follow-up after connecting with Roberto Negro (IT & General). Email: roberto@itandgeneral.com - Landline: 0330 350 1525";
 
 let currentLang = 'en';
 
@@ -524,34 +501,20 @@ function typeStep(){
 }
 typeStep();
 
-// modal controls
-function downloadVCard(){
-  const lines = [
-    'BEGIN:VCARD',
-    'VERSION:3.0',
-    'N:Negro;Roberto;;;',
-    'FN:Roberto Negro',
-    'ORG:ITG',
-    'TITLE:Cybersecurity Engineer',
-    'TEL;TYPE=CELL:+447920224546',
-    'TEL;TYPE=WORK,VOICE:+443303501525',
-    'NOTE:Mobile number is WhatsApp only. Call the landline for voice calls.',
-    'EMAIL:roberto@itandgeneral.com',
-    'URL:https://www.linkedin.com/in/roberto-negro-36b545162',
-    'URL;TYPE=WORK:https://itandgeneral.com',
-    'ADR;TYPE=WORK:;;London;;;;United Kingdom',
-    'END:VCARD'
-  ];
-  const vcard = lines.join('\r\n');
-  const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+function downloadFile(content, type, filename){
+  const blob = new Blob([content], { type });
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = 'Roberto_Negro.vcf';
+  link.download = filename;
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function downloadVCard(){
+  downloadFile(VCARD_LINES.join('\r\n'), 'text/vcard;charset=utf-8', 'Roberto_Negro.vcf');
   showFollowupToast('vcard');
 }
 
@@ -574,11 +537,9 @@ function downloadFollowUpEvent(){
   start.setDate(start.getDate() + 7);
   const end = new Date(start);
   end.setDate(end.getDate() + 1);
-
   const pad = n => String(n).padStart(2, '0');
   const dateOnly = d => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}`;
   const stamp = now.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
-
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
@@ -588,21 +549,12 @@ function downloadFollowUpEvent(){
     'DTSTAMP:' + stamp,
     'DTSTART;VALUE=DATE:' + dateOnly(start),
     'DTEND;VALUE=DATE:' + dateOnly(end),
-    'SUMMARY:Catch up with Roberto from IT & General',
-    'DESCRIPTION:Quick follow-up after connecting with Roberto Negro (IT & General). Email: roberto@itandgeneral.com - Landline: 0330 350 1525',
+    'SUMMARY:' + ICS_SUMMARY,
+    'DESCRIPTION:' + ICS_DESCRIPTION,
     'END:VEVENT',
     'END:VCALENDAR'
   ];
-  const ics = lines.join('\r\n');
-  const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = 'Catch_up_Roberto_Negro.ics';
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  downloadFile(lines.join('\r\n'), 'text/calendar;charset=utf-8', 'Catch_up_Roberto_Negro.ics');
   showFollowupToast('reminder');
 }
 
